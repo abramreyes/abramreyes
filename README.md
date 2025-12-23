@@ -1,16 +1,31 @@
-## Hi there 👋
+## 👋 Hi, I’m Abram
 
-<!--
-**abramreyes/abramreyes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software developer working across web and mobile applications.  
+I enjoy building practical systems, improving performance, and turning ideas into usable products.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Currently Working On
+- Building and improving **Schediofy**, a scheduling and booking platform  
+- Backend APIs using **Node.js**, **Ruby on Rails**, and **GraphQL**  
+- Mobile apps with **React Native**  
+- Exploring background jobs, real-time features, and LLM integrations  
+
+---
+
+## 🛠 Tools & Technologies
+- **Languages:** JavaScript, Ruby, PHP, Java  
+- **Frontend:** React, React Native, Angular  
+- **Backend:** Node.js, Express, Ruby on Rails  
+- **Databases:** PostgreSQL, MongoDB, Supabase  
+- **Other:** GraphQL, REST APIs, Git, Docker, AWS, Vercel  
+
+---
+
+## 📫 How to Reach Me
+- Email: info@hashbram.com
+- LinkedIn: [linkedin.com/in/abram-reyes](https://www.linkedin.com/in/abram-reyes/)  
+
+---
+
+Always learning, always shipping.
