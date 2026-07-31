@@ -27,5 +27,3 @@ I enjoy building practical systems, improving performance, and turning ideas int
 - LinkedIn: [linkedin.com/in/abram-reyes](https://www.linkedin.com/in/abram-reyes/)  
 
 ---
-
-Always learning, always shipping.
